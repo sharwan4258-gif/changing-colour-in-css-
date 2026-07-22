@@ -1,0 +1,38 @@
+body
+{
+    background-color: #97def2;
+    color:rgb(0, 0, 0);
+}
+button
+{
+    
+    color: rgb(0, 0, 0);
+}
+div
+{
+    
+    color: rgb(119, 119, 245);
+}
+div input 
+{
+
+color: rgb(33, 30, 30);
+}
+label 
+{
+    
+    color: rgb(0, 0, 0);
+}
+div input
+{
+    background-image:url(back.jpg.png)
+}
+body
+{
+    background-image: url(back.jpg.png);
+}
+button
+{
+    background-image: url(back.jpg.png);
+}
+
